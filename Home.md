@@ -22,6 +22,16 @@
 
 
 ### Schéma conceptuel
+<p align='justify'>Ce diagramme est présenté uniquement pour donner une idée générale du réseau de sémantique. Une version en parties séparées (plus facile à lire) suit aux pages suivantes.</p><br/>
+
+<p align='center'>
+  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_1.png' />
+  Figure 2: Diagramme visualisant toutes les catégories de dinosaures.<br/>
+</p>
+<br/>
+<br/>
+
+
 ### Problème à résoudre
 ### Base de connaissance
 
