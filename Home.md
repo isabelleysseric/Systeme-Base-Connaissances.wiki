@@ -3,8 +3,10 @@
 <br/>
 
 <p align='center'>
-  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_intro.png' />
+  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_intro.png' /><br/>
 </p>
+<br/>
+<br/>
 
 
 ## Introduction
@@ -14,7 +16,7 @@
 <p align='justify'>Dans cette section, nous analyserons et détaillerons le problème en l’accompagnant de son schéma conceptuel et de sa base de connaissances.</p><br/>
 
 <p align='center'>
-  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_2.png' />
+  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_2.png' /><br/>
   Figure 1: Représentation des composantes de base d’un système expert. Le moteur d’inférence fait fonctionner le système expert et la base de connaissances lui donne les connaissances nécessaires. L’utilisateur pose la question (données) et le système donne la réponse (résultat d’expertise)[2].<br/>
 </p>
 <br/>
@@ -25,7 +27,7 @@
 <p align='justify'>Ce diagramme est présenté uniquement pour donner une idée générale du réseau de sémantique. Une version en parties séparées (plus facile à lire) suit aux pages suivantes.</p><br/>
 
 <p align='center'>
-  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_1.png' />
+  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_1.png' /><br/>
   Figure 2: Diagramme visualisant toutes les catégories de dinosaures.<br/>
 </p>
 <br/>
