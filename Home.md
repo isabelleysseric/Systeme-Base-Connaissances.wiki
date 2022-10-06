@@ -2,6 +2,10 @@
 <br/>
 <br/>
 
+<p align='center'>
+  <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_intro.png' />
+</p>
+
 
 ## Introduction
 
