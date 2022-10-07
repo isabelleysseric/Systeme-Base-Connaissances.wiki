@@ -47,31 +47,91 @@
 
 
 ### Problème à résoudre
+<br/>
+<br/>
+
+
 ### Base de connaissance
+<br/>
+<br/>
 
 
 ## Composantes
+<br/>
+<br/>
+
+
 ### Règles expertes
+<br/>
+<br/>
+
+
 ### Fichiers nécessaires à l’exécution
+<br/>
+<br/>
+
+
 ### Guides
+<br/>
+<br/>
+
 
 ## Resultats
+<br/>
+<br/>
+
+
 ### Cas-tests
+<br/>
+<br/>
+
+
 ### Résultats obtenues	
+<br/>
+<br/>
 
 
 ## Discussion
+<br/>
+<br/>
 
 
 ## Bilan
+<br/>
+<br/>
+
+
 ### Avantage d’utiliser un SBC
+<br/>
+<br/>
+
+
 ### Difficulté pour déterminer l’expertise
+<br/>
+<br/>
+
+
 ### Avantages et contraintes de la coquille
+<br/>
+<br/>
+
+
 ### Avantages et limites du système
+<br/>
+<br/>
+
+
 ### Amélioration à apporter au système
+<br/>
+<br/>
 
 
 ## References
+<br/>
+<br/>
 
 
 ## Annexes
+<br/>
+<br/>
+
