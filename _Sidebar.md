@@ -2,6 +2,11 @@
 
 * [Home](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki)
     * [Introduction](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#introduction)
-    * [Definition](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#definition)
-    * [Candidate simulators](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#candidate-simulators)
-    * [Github repositories](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#github-repositories)
+    * [Composantes](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#composantes)
+    * [Résultats](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#resultats)
+    * [Discussion](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#discussion)
+    * [Bilan](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#bilan)
+    * [Références](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#references)
+    * [Annexes](https://github.com/isabelleysseric/Systeme-Base-Connaissances/wiki#annexes)
+
+
