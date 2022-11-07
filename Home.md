@@ -21,6 +21,14 @@
 <br/>
 
 
+## Equipe
+- [Isabelle Eysseric](https://github.com/isabelleysseric)
+- Alex Lebrun
+- [Walter Bonetti](https://github.com/IniterWorker)
+<br/>
+<br/>
+
+
 ## Introduction
 
 <p align='justify'>Dans le cadre de ce travail nous allons prendre un sujet bien connu, les dinosaures. Ils sont souvent très appréciés des enfants, mais leur classification demeure un casse-tête même pour les adultes.</p><br/>
