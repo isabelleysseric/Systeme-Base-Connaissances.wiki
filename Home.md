@@ -1,7 +1,10 @@
-# Systeme à base de connaissances: Classification de dinosaures
+# Systeme de Question / Réponse à base de connaissances
 <br/>
 <br/>
 
+## Classification de dinosaures
+<br/>
+<br/>
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Systeme-Base-Connaissances">Systeme-Base-Connaissances</a> (GitHub)
