@@ -1,6 +1,6 @@
-<h1 align="center">Systeme de Question / Réponse à base de connaissances<br><i>Système expert à base de connaissances</i></h1>
+<h1 align="center">Knowledge-Based Question/Answer System<br><i>Knowledge-Based Expert System</i></h1>
 
-<h2 align="center">Classification de dinosaures</h2>
+<h2 align="center">Dinosaur classification</h2>
 
 <h2 align="center">    
 
@@ -59,7 +59,7 @@
 <br/>
 
 
-## Equipe
+## Team
 - [Isabelle Eysseric](https://github.com/isabelleysseric)
 - Alex Lebrun
 - [Walter Bonetti](https://github.com/IniterWorker)
@@ -69,50 +69,50 @@
 
 ## Introduction
 
-<p align='justify'>Dans le cadre de ce travail nous allons prendre un sujet bien connu, les dinosaures. Ils sont souvent très appréciés des enfants, mais leur classification demeure un casse-tête même pour les adultes.</p><br/>
+<p align='justify'>In this work, we will take a well-known subject, dinosaurs. They are often very popular with children, but their classification remains a puzzle even for adults.</p><br/>
 
-<p align='justify'>Dans cette section, nous analyserons et détaillerons le problème en l’accompagnant de son schéma conceptuel et de sa base de connaissances.</p><br/>
+<p align='justify'>In this section, we will analyze and detail the problem by accompanying it with its conceptual diagram and its knowledge base.</p><br/>
 
 <p align='center'>
   <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_2.png' /><br/>
-  Figure 1: Représentation des composantes de base d’un système expert. Le moteur d’inférence fait fonctionner le système expert et la base de connaissances lui donne les connaissances nécessaires. L’utilisateur pose la question (données) et le système donne la réponse (résultat d’expertise)[2].<br/>
+  Figure 1: Representation of the basic components of an expert system. The inference engine runs the expert system and the knowledge base gives it the necessary knowledge. The user asks the question (data) and the system gives the answer (expert result)[2].<br/>
 </p>
 <br/>
 <br/>
 
 
-### Schéma conceptuel
-<p align='justify'>Ce diagramme est présenté uniquement pour donner une idée générale du réseau de sémantique. Une version en parties séparées (plus facile à lire) suit aux pages suivantes.</p><br/>
+### Conceptual diagram
+<p align='justify'>This diagram is presented only to give a general idea of ​​the semantic network. A version in separate parts (easier to read) follows on the following pages.</p><br/>
 
 <p align='center'>
   <img src='https://github.com/isabelleysseric/Systeme-Base-Connaissances/blob/master/images/sbc_1.png' /><br/>
-  Figure 2: Diagramme visualisant toutes les catégories de dinosaures.<br/>
+  Figure 2: Diagram visualizing all categories of dinosaurs.<br/>
 </p>
 <br/>
 <br/>
 
 
-### Problème à résoudre
+### Problem to solve
 <br/>
 <br/>
 
 
-### Base de connaissance
+### Knowledge base
 <br/>
 <br/>
 
 
-## Composantes
+## Components
 <br/>
 <br/>
 
 
-### Règles expertes
+### Expert rules
 <br/>
 <br/>
 
 
-### Fichiers nécessaires à l’exécution
+### Files needed for execution
 <br/>
 <br/>
 
@@ -122,17 +122,17 @@
 <br/>
 
 
-## Resultats
+## Results
 <br/>
 <br/>
 
 
-### Cas-tests
+### Test cases
 <br/>
 <br/>
 
 
-### Résultats obtenues	
+### Results obtained	
 <br/>
 <br/>
 
@@ -142,32 +142,32 @@
 <br/>
 
 
-## Bilan
+## Assessment
 <br/>
 <br/>
 
 
-### Avantage d’utiliser un SBC
+### Advantage of using a SBC
 <br/>
 <br/>
 
 
-### Difficulté pour déterminer l’expertise
+### Difficulty in determining expertise
 <br/>
 <br/>
 
 
-### Avantages et contraintes de la coquille
+### Advantages and constraints
 <br/>
 <br/>
 
 
-### Avantages et limites du système
+### Advantages and limits of the system
 <br/>
 <br/>
 
 
-### Amélioration à apporter au système
+### Improvements to be made to the system
 <br/>
 <br/>
 
